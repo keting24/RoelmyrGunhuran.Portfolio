@@ -1,0 +1,123 @@
+body{
+  background-color: rgb(145, 147, 148);
+  
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+ 
+
+}
+.top{
+  
+  overflow: hidden;
+  background: transparent;
+  box-shadow: 0 4px 8px rgba(198, 31, 31, 0.2);
+}
+
+.tops{
+  color: aqua;
+  padding-right: 20px;
+  font-family: monospace;
+  font-size: 20px;
+  font-style: italic;
+  display: inline-block;
+    
+}
+.menu{
+  
+  float: right;
+
+}
+
+.menu ul {
+  font-size: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+    
+    
+}
+
+.menu a{
+  text-decoration: none;
+  color: aqua;
+  padding: 10px;
+  
+  
+
+}
+.menu li{
+    
+    margin-top: 20px;
+    display: inline-block;
+    margin-left: 15px;
+    
+
+    
+}
+
+.menu a:hover{
+
+    color: rgb(139, 31, 31);
+    text-decoration: underline;
+    
+     border-radius: 20px;
+}
+
+.myself {
+  
+  color: aqua;
+  text-align: center;
+  margin-top: 10rem;
+  margin-left: -74rem;
+  font-size: 20px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.upper{
+  display: inline-block;
+  color: aqua;
+  
+}
+.name{
+  margin-left: 20px;
+  display: inline-block;
+  margin-top: 0;
+  font-weight: bold;
+  font-size: 4em;
+  font-family: monospace;
+  font-style: oblique;
+  letter-spacing: 10px;
+  width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: 
+     typing 1.5s steps(12),
+     cursor .4s step-end infinite alternate;
+}
+@keyframes cursor{
+  50% { border-color: transparent;}
+}
+@keyframes typing {
+  from {width: 0;}
+}
+
+#picture img {
+  width: 3in;
+  height: 3in;
+  float: none;
+  border-radius: 80px;
+  display: block;
+  margin-top: -50px;
+  margin-left: 350px;
+  
+  background: linear-gradient(to right, rgb(3, 188, 244), rgb(5, 33, 189));
+  padding: 5px;
+}
+
+#picture {
+  margin:0 auto;
+  width: fit-content;
+  
+}
